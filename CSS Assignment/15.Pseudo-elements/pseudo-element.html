@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Element</title>
+
+    <style>
+        h1{
+            background-color: #a5cbd6;
+            padding: 5px;
+            color: #f1f1f1;
+            text-align: center;
+        }
+
+        p::first-letter{
+            color: rgb(30, 193, 139);
+            font-size: 24px;
+            font-weight: bold;
+        }
+        p::first-line{
+            font-style: italic;
+        }
+        p::selection{
+            background-color: #15b7b9;
+            color: #f0ffff
+        }
+        button{
+            padding: 5px;
+            border: none;
+            border-radius: 5px;
+            margin-left: 50%;
+            margin-top: 10%;
+            background-color: lawngreen;
+        }
+        button::before{
+            content: " Load ";
+            color: azure;
+        }
+        button::after{
+            content: " Page";
+            color: salmon;
+        }
+        button:hover{
+            background-color:limegreen;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Demonstration of Pseudo Element</h1>
+
+    <p>Nature, in its purest form, is a symphony of interconnected elements that make up our world, from the smallest microbe to the largest mountain.. It provides us with the essentials of life – the air we breathe, the water we drink, and the food we eat.
+     Beyond sustenance, nature offers immeasurable beauty and solace, inspiring artists and providing a source of wonder for all. It is a delicate balance, however, easily disrupted by human actions, making it crucial to protect and preserve this invaluable gift for ourselves and future generations. 
+    </p>
+
+    <Button>Next</Button>
+</body>
+</html>

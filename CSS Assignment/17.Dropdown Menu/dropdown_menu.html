@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown Menu</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-bar {
+            background-color: #16546f;
+            color: white;
+           
+        }
+        .nav-bar ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        .nav-bar li {
+            position: relative;
+           
+        }
+        .nav-bar a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            display: block;
+        }
+        .nav-bar a:hover {
+            background-color: #18789b;
+        }
+        .menu {
+            display: none;
+            position: absolute;
+            background-color: #16546f;
+            top: 48px;
+            min-width: 150px;
+           
+        }
+        .menu a {
+            padding: 10px;
+        }
+        .nav-bar li:hover .menu {
+            display: block;
+        }
+        .nav-bar h1 {
+            margin: 0;
+            padding: 5px;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <nav class="nav-bar">
+        <h1>Demonstration of Dropdown Menu</h1>
+        
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li>
+                <a href="#">Product &DoubleDownArrow;</a>
+                <div class="menu">
+                    <a href="#">Hoodies</a>
+                    <a href="#">Denims</a>
+                    <a href="#">Floaters</a>
+                    <a href="#">Sneakers</a>
+                </div>
+            </li>
+            <li><a href="#">Your Cart</a></li>
+
+        </ul>
+
+
+
+    </nav>
+
+</body>
+</html>
